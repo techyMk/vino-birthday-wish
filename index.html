@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vino💙</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/vino.png">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+    <div class="petals" id="petalsContainer"></div>
+    
+    
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+        </div>
+
+        <!-- Step 1: Greeting -->
+        <div class="step" id="step1">
+            <h1>Happy Birthday, Vino!</h1>
+            <p>I've created something magical just for you.</p>
+            <p>Are you ready to begin this special journey?</p>
+            <img src="assets/mk.png" style="height: 200px;width: 200px;" alt="">
+            <button class="btn" onclick="nextStep()">Open Your Gift</button>
+        </div>
+
+        <!-- Step 2: Name Input -->
+        <div class="step" id="step2">
+            <h2>Let's Make This Personal</h2>
+            <p>What's the name of the most beautiful birthday girl in the world?</p>
+            <input type="text" class="name-input" id="nameInput" placeholder="Enter your name">
+            <button class="btn" onclick="saveName()">Continue</button>
+        </div>
+
+        <!-- Step 3: Heart Animation -->
+        <div class="step" id="step3">
+            <h2>For You, <span id="displayName">My Love</span></h2>
+            <p>Click the heart — it’s just a small way of sending some warmth your way!💙</p>
+            <div class="heart" id="interactiveHeart" onclick="createHearts()"></div>
+            <div id="heartMessage" class="message-box">
+                <p>Some names just quietly stay with you, more than you expect, <span id="heartName">my friend</span>.</p>
+            </div>
+            <button class="btn" onclick="nextStep()">Continue to Your Message</button>
+        </div>
+
+        <!-- Step 4: Birthday Message -->
+        <div class="step" id="step4">
+            <h2>My Special Message For You</h2>
+            <div class="photo-frame">
+                <!-- Replace with your image path -->
+                <img src="assets/vino.png" alt="Beautiful You">
+            </div>
+            <div id="typedMessage" class="message-box">
+                <p class="typing-effect" id="typingText"></p>
+            </div>
+            <button class="btn" onclick="nextStep()">See Your Surprise</button>
+        </div>
+
+        <!-- Step 5: Memory Lane -->
+        <div class="step" id="step5">
+            <h2>Special Moments</h2>
+            <p>Some memories to cherish ...</p>
+            <div class="memory-container">
+                <div class="polaroid">
+                    <img src="assets/vino1.png" alt="Memory 1">
+                    <div class="polaroid-caption">03/05/23 ig 🤔 </div>
+                </div>
+                <div class="polaroid">
+                    <img src="assets/vino2.png" alt="Memory 2">
+                    <div class="polaroid-caption">03/03/26</div>
+                </div>
+               
+            </div>
+            <button class="btn" onclick="nextStep()">Your Final Surprise</button>
+        </div>
+
+        <!-- Step 6: Final Wish -->
+        <div class="step" id="step6">
+            <h1>🎉 Happy Birthday, <span id="finalName">Vino 💙</span>! 🎂</h1>
+        
+            <p>✨ May your day be filled with endless joy, sweet laughter, and all the love your heart can hold ✨</p>
+            <p>🌟 You light up my world just by being in it — like a million stars in my sky. 🌌</p>
+        
+            <p>⏳ Counting every moment till our first message and celebrate this magical day together! but apart 🥰</p>
+        
+            <p>💌 Sending you warm wishes, forever and always... 💫</p>
+        
+            <div class="signature">Ippadiku, Mk🤓🧡</div>
+        
+            </div>
+        </div>
+        
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
